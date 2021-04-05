@@ -20,7 +20,7 @@ You will see an output as shown in Figure 1.
 $ ./ey-mooc-grader-sfc
 ```
 
-<center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_run.png" alt="grader_app_run"/></center>
+<center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_run.png" alt="grader_app_run"/></center>
 
 Figure 1: Output of running ey-mooc-grader-sfc application
 
@@ -48,7 +48,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_help_arg.png" alt="grader_app_help_arg"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_help_arg.png" alt="grader_app_help_arg"/></center>
 
   Figure 2: Output of running ey-mooc-grader-sfc help argument
 
@@ -78,7 +78,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_version_arg.png" alt="grader_app_version_arg"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_version_arg.png" alt="grader_app_version_arg"/></center>
 
   Figure 3: Output of running ey-mooc-grader-sfc version argument
 
@@ -106,7 +106,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_auth_cmd_help.png" alt="grader_app_auth_cmd_help"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_auth_cmd_help.png" alt="grader_app_auth_cmd_help"/></center>
 
   Figure 4: Output of running ey-mooc-grader-sfc help argument with auth command
 
@@ -139,7 +139,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_auth_cmd.png" alt="grader_app_auth_cmd"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_auth_cmd.png" alt="grader_app_auth_cmd"/></center>
 
   Figure 5: Output of authenticating yourself with ey-mooc-grader-sfc auth command
 
@@ -162,7 +162,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_check_cmd_help.png" alt="grader_app_check_cmd_help"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_check_cmd_help.png" alt="grader_app_check_cmd_help"/></center>
 
   Figure 6: Output of running ey-mooc-grader-sfc help argument with check command
 
@@ -186,7 +186,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_check_cmd.png" alt="grader_app_check_cmd"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_check_cmd.png" alt="grader_app_check_cmd"/></center>
 
   Figure 7: Output of grading your solution with ey-mooc-grader-sfc check command
 
@@ -214,7 +214,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_status_cmd_help.png" alt="grader_app_status_cmd_help"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_status_cmd_help.png" alt="grader_app_status_cmd_help"/></center>
 
   Figure 8: Output of running ey-mooc-grader-sfc help command with status
 
@@ -237,7 +237,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_status_cmd.png" alt="grader_app_status_cmd"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_status_cmd.png" alt="grader_app_status_cmd"/></center>
 
   Figure 9: Output of grading your solution with ey-mooc-grader-sfc status command
 
@@ -265,7 +265,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_open_cmd.png" alt="grader_app_open_cmd"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_open_cmd.png" alt="grader_app_open_cmd"/></center>
 
   Figure 10: Output of opening the e-Yantra MOOC portal with ey-mooc-grader-sfc open command
 
@@ -291,7 +291,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
   
 
-  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_update_cmd.png" alt="grader_app_update_cmd"/></center>
+  <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_update_cmd.png" alt="grader_app_update_cmd"/></center>
 
   Figure 11: Output of downloading the latest ey-mooc-grader-sfc application with update command
 
@@ -303,7 +303,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
     
 
-    <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_update_cmd_no_input.png" alt="grader_app_update_cmd_no_input"/></center>
+    <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_update_cmd_no_input.png" alt="grader_app_update_cmd_no_input"/></center>
 
     Figure 12: Output of denial to download the latest ey-mooc-grader-sfc application with update command
 
@@ -313,7 +313,7 @@ Figure 1: Output of running ey-mooc-grader-sfc application
 
     
 
-    <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/grader_app_update_cmd_yes_input.png" alt="grader_app_update_cmd_yes_input"/></center>
+    <center><img src="https://raw.githubusercontent.com/kalindkaria/typora-md-assets/master/sfc_part1_mooc/assets/ey_mooc_grader_app/grader_app_update_cmd_yes_input.png" alt="grader_app_update_cmd_yes_input"/></center>
 
     Figure 13: Output of accepting to download the latest ey-mooc-grader-sfc application with update command
 
